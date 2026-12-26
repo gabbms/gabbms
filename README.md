@@ -16,10 +16,6 @@
 
 Estudo Engenharia de Software e construo aplicações web de ponta a ponta: modelagem de banco de dados, API e interface. Hoje estou focado em **React + TypeScript** no front-end e **Python (FastAPI) + PostgreSQL** no back-end.
 
-### Construindo agora
-
-**Gestor acadêmico para estudantes**: controle de faltas, notas com cálculo de "quanto preciso tirar para passar" e prazos de provas e trabalhos.<br>
-Stack: React · TypeScript · FastAPI · PostgreSQL · Docker
 
 ### Projetos que já fiz
 
